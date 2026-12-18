@@ -284,7 +284,7 @@
     "uncertainty" : 3.61,
     "releaseDate" : "2026-12-14",
     "tokens" : "11.0B",
-    "cost" : "$54.74",
+    "cost" : "$68.69",
     "detailsUrl" : "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "extras" : {
       "agentOrganization" : "Anthropic",
